@@ -1,0 +1,12 @@
+/blog/digital-collaboration-schools.html
+/blog
+/blog/interactive-learning-platforms.html
+/blog/virtual-reality-classroom.html
+/digital-learning-tools.html
+/
+/interactive-learning-platforms.html
+/online-collaboration-systems.html
+/privacy-policy.html
+/sign-in.html
+/sign-up.html
+/virtual-reality-education.html

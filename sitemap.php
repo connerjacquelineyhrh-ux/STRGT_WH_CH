@@ -1,0 +1,66 @@
+<?php header("Content-Type: application/xml; charset=utf-8");
+$domain = isset($_SERVER["HTTPS"]) && $_SERVER["HTTPS"] === "on" ? "https" : "http";
+$domain .= "://".$_SERVER["HTTP_HOST"];
+echo str_replace("##SITE_DOMAIN##", $domain, '<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url>
+<loc>##SITE_DOMAIN##/blog/digital-collaboration-schools.html</loc>
+<lastmod>2025-11-10T12:14:29+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/blog</loc>
+<lastmod>2025-11-10T12:14:29+00:00</lastmod>
+<priority>1.00</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/blog/interactive-learning-platforms.html</loc>
+<lastmod>2025-11-10T12:14:29+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/blog/virtual-reality-classroom.html</loc>
+<lastmod>2025-11-10T12:14:29+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/digital-learning-tools.html</loc>
+<lastmod>2025-11-10T12:14:29+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>/</loc>
+<lastmod>2025-11-10T12:14:29+00:00</lastmod>
+<priority>1.00</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/interactive-learning-platforms.html</loc>
+<lastmod>2025-11-10T12:14:29+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/online-collaboration-systems.html</loc>
+<lastmod>2025-11-10T12:14:29+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/privacy-policy.html</loc>
+<lastmod>2025-11-10T12:14:29+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/sign-in.html</loc>
+<lastmod>2025-11-10T12:14:29+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/sign-up.html</loc>
+<lastmod>2025-11-10T12:14:29+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+<url>
+<loc>##SITE_DOMAIN##/virtual-reality-education.html</loc>
+<lastmod>2025-11-10T12:14:29+00:00</lastmod>
+<priority>0.90</priority>
+</url>
+</urlset>');
